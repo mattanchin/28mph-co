@@ -652,18 +652,21 @@ input, textarea, select { font: inherit; }
 }
 .flow-map__track {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 0;
   position: relative;
 }
 .flow-map__line {
-  flex: 1;
-  height: 1px;
+  width: 1px;
+  height: 32px;
   background: var(--gray-80);
+  flex: none;
+  margin-left: 6px;
 }
 .flow-node {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
@@ -677,6 +680,7 @@ input, textarea, select { font: inherit; }
   transition: background var(--base-t), border-color var(--base-t), transform var(--base-t);
   position: relative;
   z-index: 1;
+  flex-shrink: 0;
 }
 .flow-node.active .flow-node__dot {
   background: var(--green);
@@ -689,10 +693,11 @@ input, textarea, select { font: inherit; }
   font-size: 10px;
   color: var(--gray-70);
   letter-spacing: 0.06em;
-  white-space: nowrap;
+  white-space: normal;
   transition: color var(--base-t);
-  text-align: center;
-  max-width: 80px;
+  text-align: left;
+  max-width: 160px;
+  line-height: 1.4;
 }
 .flow-node.active .flow-node__label { color: var(--white); }
 
@@ -1080,9 +1085,6 @@ input, textarea, select { font: inherit; }
   .client-tiles { grid-template-columns: 1fr; gap: 32px; }
   .method-layout { grid-template-columns: 1fr; }
   .flow-map { position: relative; top: 0; }
-  .flow-map__track { flex-direction: column; align-items: flex-start; gap: 0; }
-  .flow-map__line { width: 1px; height: 28px; flex: none; }
-  .flow-node { flex-direction: row; gap: 12px; }
   .flow-node__label { max-width: none; }
   .engage-grid { grid-template-columns: 1fr; }
   .ai-caps { grid-template-columns: 1fr; }
