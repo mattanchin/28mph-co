@@ -89,7 +89,7 @@ input, textarea, select { font: inherit; }
   font-size: var(--display);
   font-weight: var(--bold);
   line-height: 1.0;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.028em;
 }
 .h1 {
   font-size: var(--h1);
