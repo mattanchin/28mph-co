@@ -4,16 +4,16 @@
 :root {
   --black: #0F0F0F;
   --white: #FAFAFA;
-  --green: #00A85A;
-  --green-hover: #009A50;
+  --green: #18B185;
+  --green-hover: #14A078;
   --gray-90: #1A1A1A;
   --gray-80: #2A2A2A;
   --gray-70: #4A4A4A;
   --gray-40: #999999;
   --gray-10: #F0F0F0;
 
-  --font: 'Inter', sans-serif;
-  --mono: 'JetBrains Mono', monospace;
+  --font: 'Maison Neue', 'Inter', sans-serif;
+  --mono: 'Maison Neue Mono', 'JetBrains Mono', monospace;
 
   --display: clamp(48px, 7vw, 88px);
   --h1: clamp(36px, 4.5vw, 52px);
@@ -152,21 +152,21 @@ input, textarea, select { font: inherit; }
   padding: 0 var(--gutter);
 }
 .nav__logo {
-  font-size: 18px;
+  position: relative;
+  font-size: 22px;
   font-weight: var(--bold);
   letter-spacing: -0.03em;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 2px;
 }
 .nav__logo .dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  background: var(--green);
+  position: absolute;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  margin-left: -2px;
-  margin-bottom: -1px;
+  background: var(--green);
+  left: 10px;
+  top: 16px;
 }
 .nav__links {
   display: flex;
@@ -686,7 +686,7 @@ input, textarea, select { font: inherit; }
   background: var(--green);
   border-color: var(--green);
   transform: scale(1.2);
-  box-shadow: 0 0 12px rgba(0,168,90,0.4);
+  box-shadow: 0 0 12px rgba(24,177,133,0.4);
 }
 .flow-node__label {
   font-family: var(--mono);
@@ -982,8 +982,8 @@ input, textarea, select { font: inherit; }
 .form__success {
   display: none;
   padding: 24px;
-  background: rgba(0,168,90,0.08);
-  border: 1px solid rgba(0,168,90,0.2);
+  background: rgba(24,177,133,0.08);
+  border: 1px solid rgba(24,177,133,0.2);
   border-radius: 8px;
   font-size: var(--base);
   color: var(--white);

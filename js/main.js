@@ -127,7 +127,7 @@ function initHeroCanvas() {
     const period    = 20000;
     const progress  = (elapsed % period) / period;
     const avenueX   = canvas.width + GRID - progress * (canvas.width + GRID * 2);
-    ctx.strokeStyle = 'rgba(0,168,90,0.07)';
+    ctx.strokeStyle = 'rgba(24,177,133,0.07)';
     ctx.lineWidth   = 1.5;
     ctx.beginPath();
     ctx.moveTo(avenueX, 0);
