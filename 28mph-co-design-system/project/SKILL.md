@@ -19,10 +19,10 @@ If the user invokes this skill without any other guidance, ask them what they wa
 
 ## Non-negotiables
 
-- Dark mode is the hero. Near-black canvas (#0F0F0F), white type (#FAFAFA), one green accent (#00A85A) per screen.
+- Dark mode is the hero. Near-black canvas (#0F0F0F), white type (#FAFAFA), one green accent (#18B185) per screen.
 - Green is never a background. Small elements only — logo dot, button, active state, 2px left border.
 - Ratio: 60% black, 35% white, 5% green.
-- Type: Inter (Maison Neue substitute), JetBrains Mono for eyebrows and step numbers.
+- Type: Maison Neue (self-hosted, see `fonts/`), fallback Inter. Maison Neue Mono for eyebrows and step numbers, fallback JetBrains Mono.
 - Left-aligned. Generous spacing. No shadows. Minimal rounding (4 or 8).
 - **No emoji. No gradients (except one faint radial). No illustrations. No bounce.**
 - Voice: direct, precise, confident without performing. No "leverage," "utilize," "synergy," "holistic," "robust," "innovative," "transformation."
