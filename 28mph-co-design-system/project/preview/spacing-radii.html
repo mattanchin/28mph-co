@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:200px; }
+.row { display:flex; gap:20px; align-items:center; }
+.sw { width:110px; height:110px; background:#1A1A1A; border:1px solid #2A2A2A; display:flex; align-items:flex-end; padding:10px; font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; color:#4A4A4A; letter-spacing:0.05em; }
+.r-sm { border-radius:4px; }
+.r-md { border-radius:8px; }
+.r-full { border-radius:9999px; width:110px; height:48px; padding:0 20px; align-items:center; }
+.note { flex:1; font-family:'Maison Neue',Inter,sans-serif; font-size:13px; color:#999999; line-height:1.55; }
+</style>
+</head><body>
+<div class="row">
+  <div class="sw r-sm">4 · SM</div>
+  <div class="sw r-md">8 · MD</div>
+  <div class="sw r-full" style="align-self:center">FULL · RARE</div>
+  <div class="note">Minimal rounding. 4px on buttons/inputs, 8px on cards. Full-round pills are rare — this is a strategy firm, not a lifestyle app. Shadows: effectively none.</div>
+</div>
+</body></html>

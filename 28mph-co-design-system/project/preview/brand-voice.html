@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:320px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.col { border:1px solid #2A2A2A; border-radius:8px; padding:20px; }
+.col.dont { border-color:#2A2A2A; opacity:0.85; }
+.col.do { border-color:#18B185; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.1em; margin-bottom:12px; }
+.tag.do { color:#18B185; }
+.tag.dont { color:#4A4A4A; }
+.quote { font-family:'Maison Neue',Inter,sans-serif; font-size:16px; line-height:1.55; color:#FAFAFA; margin:0 0 14px; }
+.quote.dont { color:#999999; text-decoration:line-through; text-decoration-color:#4A4A4A; }
+.note { font-family:'Maison Neue',Inter,sans-serif; font-size:12px; color:#4A4A4A; line-height:1.5; border-top:1px solid #1A1A1A; padding-top:12px; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="col dont">
+    <div class="tag dont">DON'T</div>
+    <p class="quote dont">"We leverage cutting-edge AI tools to provide enhanced insights for our clients."</p>
+    <div class="note">Corporate jargon. "Leverage," "cutting-edge," "enhanced" — all banned. No voice.</div>
+  </div>
+  <div class="col do">
+    <div class="tag do">DO</div>
+    <p class="quote">"We've built AI into the work in a way that actually changes what's possible — not as a gimmick, but as infrastructure."</p>
+    <div class="note">Direct. Precise. A point of view. Sounds like 28mph, not any consulting firm.</div>
+  </div>
+</div>
+</body></html>

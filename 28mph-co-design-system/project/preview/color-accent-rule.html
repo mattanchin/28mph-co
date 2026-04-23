@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:240px; }
+.grid { display:grid; grid-template-columns: 1fr 1fr; gap:16px; height:100%; }
+.panel { border:1px solid #2A2A2A; border-radius:8px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.1em; }
+.do { color:#18B185; }
+.dont { color:#999999; }
+.demo { flex:1; display:flex; align-items:center; justify-content:center; border-radius:4px; }
+.demo-ok { background:#1A1A1A; color:#FAFAFA; font-size:14px; font-weight:500; }
+.dot { width:10px; height:10px; border-radius:50%; background:#18B185; display:inline-block; margin-right:8px; vertical-align:middle; }
+.demo-bad { background:#18B185; color:#0F0F0F; font-size:14px; font-weight:500; }
+.note { font-family:'Maison Neue',Inter,sans-serif; font-size:12px; color:#4A4A4A; line-height:1.45; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="panel">
+    <div class="tag do">DO — THE GREEN LIGHT</div>
+    <div class="demo demo-ok"><span class="dot"></span>One accent per screen</div>
+    <div class="note">Small elements only: logo dot, active state, button, 2px left border.</div>
+  </div>
+  <div class="panel">
+    <div class="tag dont">DON'T — GREEN AS BG</div>
+    <div class="demo demo-bad">Full green surface</div>
+    <div class="note">Never a banner, card fill, or dominant color. If it's everywhere, it loses meaning.</div>
+  </div>
+</div>
+</body></html>

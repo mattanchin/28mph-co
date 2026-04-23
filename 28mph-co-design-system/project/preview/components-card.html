@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:280px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.card { background:#1A1A1A; border:1px solid #2A2A2A; border-radius:8px; padding:28px; }
+.card.hover { border-color:#18B185; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; color:#4A4A4A; letter-spacing:0.08em; margin-bottom:16px; }
+.ico { width:24px; height:24px; margin-bottom:20px; color:#FAFAFA; }
+.title { font-family:'Maison Neue',Inter,sans-serif; font-size:22px; font-weight:500; letter-spacing:-0.01em; color:#FAFAFA; margin:0 0 10px; }
+.body { font-family:'Maison Neue',Inter,sans-serif; font-size:14px; line-height:1.55; color:#999999; margin:0; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="card">
+    <div class="tag">DEFAULT</div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+    <h3 class="title">Strategy &amp; Positioning</h3>
+    <p class="body">Clarify where you are, where you're going, and why it matters to the people you most need to reach.</p>
+  </div>
+  <div class="card hover">
+    <div class="tag" style="color:#18B185">HOVER · BORDER BRIGHTENS</div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+    <h3 class="title">Narrative &amp; Brand</h3>
+    <p class="body">Build the story that aligns your internal reality with your external expression — and actually moves people.</p>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:220px; display:flex; flex-direction:column; justify-content:center; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.08em; color:#18B185; margin-bottom:40px; }
+.map { position:relative; display:flex; justify-content:space-between; align-items:center; padding:0 10px; }
+.map::before { content:''; position:absolute; left:20px; right:20px; top:50%; height:1px; background:#2A2A2A; transform:translateY(-50%); z-index:0; }
+.node { position:relative; display:flex; flex-direction:column; align-items:center; gap:16px; z-index:1; }
+.circle { width:16px; height:16px; border-radius:50%; border:1px solid #2A2A2A; background:#0F0F0F; }
+.circle.active { background:#18B185; border-color:#18B185; box-shadow:0 0 0 4px rgba(24,177,133,0.15); }
+.lbl { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.08em; color:#4A4A4A; }
+.lbl.active { color:#FAFAFA; }
+.num { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; color:#4A4A4A; position:absolute; top:-26px; }
+</style>
+</head><body>
+<div class="tag">THE 28MPH FLOW METHOD™ · STEP 03 ACTIVE</div>
+<div class="map">
+  <div class="node"><span class="num">01</span><div class="circle"></div><div class="lbl">Destination</div></div>
+  <div class="node"><span class="num">02</span><div class="circle"></div><div class="lbl">Grid</div></div>
+  <div class="node"><span class="num">03</span><div class="circle active"></div><div class="lbl active">Friction</div></div>
+  <div class="node"><span class="num">04</span><div class="circle"></div><div class="lbl">Route</div></div>
+  <div class="node"><span class="num">05</span><div class="circle"></div><div class="lbl">Flow</div></div>
+</div>
+</body></html>

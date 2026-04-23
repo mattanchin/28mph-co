@@ -1,0 +1,28 @@
+/* Shared styles for preview/ cards. Each card is ~700×<h>px. */
+@import url('../colors_and_type.css');
+
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  box-sizing: border-box;
+  padding: 28px;
+  width: 700px;
+  overflow: hidden;
+}
+body.light { background: var(--color-white); color: var(--color-black); }
+* { box-sizing: border-box; }
+
+.row { display: flex; gap: 16px; align-items: stretch; flex-wrap: wrap; }
+.col { display: flex; flex-direction: column; gap: 12px; }
+.grow { flex: 1; }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--color-gray-40);
+  text-transform: none;
+  margin: 0 0 12px 0;
+}
+.eyebrow--accent { color: var(--color-green); }

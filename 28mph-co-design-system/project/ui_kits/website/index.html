@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>28mph & Co. — UI Kit</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"/>
+<style>
+  html, body { margin: 0; padding: 0; background: #0F0F0F; color: #FAFAFA;
+    font-family: 'Maison Neue', Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+  * { box-sizing: border-box; }
+  a { text-decoration: none; }
+  ::selection { background: #18B185; color: #0F0F0F; }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="Icons.jsx"></script>
+<script type="text/babel" src="Components.jsx"></script>
+<script type="text/babel" src="FlowDiagram.jsx"></script>
+<script type="text/babel" src="Pages.jsx"></script>
+
+<script type="text/babel">
+function App() {
+  const [page, setPage] = React.useState(() => localStorage.getItem('28mph_page') || 'home');
+  const [scrolled, setScrolled] = React.useState(false);
+  React.useEffect(() => {
+    const h = () => setScrolled(window.scrollY > 80);
+    window.addEventListener('scroll', h);
+    return () => window.removeEventListener('scroll', h);
+  }, []);
+  const nav = (p) => { setPage(p); localStorage.setItem('28mph_page', p); window.scrollTo(0, 0); };
+  const P = { home: HomePage, about: AboutPage, method: MethodPage, services: ServicesPage, contact: ContactPage }[page] || HomePage;
+  return (
+    <div data-screen-label={`28mph \u2014 ${page}`}>
+      <Nav active={page} onNavigate={nav} scrolled={scrolled}/>
+      <main><P onNavigate={nav}/></main>
+      <Footer onNavigate={nav}/>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:200px; padding:0; }
+.nav { height:72px; display:flex; align-items:center; padding:0 40px; background:rgba(15,15,15,0.85); backdrop-filter:blur(16px); border-bottom:1px solid #1A1A1A; }
+.wm { position:relative; font-family:'Maison Neue',Inter,sans-serif; font-weight:700; font-size:22px; letter-spacing:-0.03em; color:#FAFAFA; }
+.wm .dot { position:absolute; width:6px; height:6px; border-radius:50%; background:#18B185; left:10px; top:16px; }
+.links { display:flex; gap:28px; margin-left:auto; align-items:center; font-family:'Maison Neue',Inter,sans-serif; font-size:14px; font-weight:500; color:#999999; }
+.links a { color:#999999; text-decoration:none; position:relative; padding:4px 0; }
+.links a.active { color:#FAFAFA; }
+.links a.active::after { content:''; position:absolute; left:0; right:0; bottom:-6px; height:2px; background:#18B185; }
+.cta { margin-left:24px; padding:8px 20px; border:1px solid #FAFAFA; border-radius:4px; color:#FAFAFA; font-size:14px; font-weight:500; }
+.panel { padding:32px 40px; font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.08em; color:#4A4A4A; }
+</style>
+</head><body>
+<div class="nav">
+  <span class="wm">28mph &amp; Co.<span class="dot"></span></span>
+  <div class="links">
+    <a>About</a><a class="active">Method</a><a>Services</a><a>Work</a>
+    <span class="cta">Let's talk</span>
+  </div>
+</div>
+<div class="panel">72PX · BLURRED ON SCROLL · ACTIVE LINK = 2PX GREEN UNDERLINE</div>
+</body></html>

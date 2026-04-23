@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { height:220px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.cell { display:flex; flex-direction:column; gap:10px; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; color:#4A4A4A; letter-spacing:0.08em; }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:14px 28px; border-radius:4px; font-family:'Maison Neue',Inter,sans-serif; font-weight:500; font-size:16px; border:1px solid transparent; line-height:1; width:fit-content; }
+.btn-primary { background:#00A85A; color:#0F0F0F; }
+.btn-primary-hover { background:#009A50; color:#0F0F0F; }
+.btn-outline { background:transparent; color:#FAFAFA; border-color:#FAFAFA; }
+.btn-outline-hover { background:#FAFAFA; color:#0F0F0F; border-color:#FAFAFA; }
+.btn-small { padding:8px 20px; font-size:14px; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="cell">
+    <div class="tag">PRIMARY · DEFAULT</div>
+    <a class="btn btn-primary">Find your 28mph →</a>
+    <div class="tag" style="margin-top:6px">PRIMARY · HOVER</div>
+    <a class="btn btn-primary-hover">Find your 28mph →</a>
+  </div>
+  <div class="cell">
+    <div class="tag">OUTLINE · DEFAULT</div>
+    <a class="btn btn-outline btn-small">Let's talk</a>
+    <div class="tag" style="margin-top:6px">OUTLINE · HOVER (INVERT)</div>
+    <a class="btn btn-outline-hover btn-small">Let's talk</a>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="card.css">
+<style>
+body { padding:0; height:auto; background:#0F0F0F; }
+.wrap { display:grid; grid-template-columns: 1.4fr 1fr 1fr; height:100%; }
+.panel { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:36px 24px; gap:18px; border-right:1px solid #1A1A1A; }
+.panel:last-child { border-right:none; }
+.tag { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:10px; letter-spacing:0.12em; color:#4A4A4A; }
+.big { width:180px; height:180px; }
+.mid { width:88px; height:110px; }
+.sm { width:40px; height:50px; }
+.tiny { width:20px; height:25px; }
+.cap { font-family:'Maison Neue Mono','JetBrains Mono',monospace; font-size:9px; letter-spacing:0.1em; color:#4A4A4A; text-align:center; }
+.stack { display:flex; align-items:flex-end; gap:18px; }
+</style>
+</head><body>
+<div class="wrap">
+  <div class="panel">
+    <div class="tag">PRIMARY LOCKUP · DARK</div>
+    <img class="big" src="../assets/logo/lockup-white.svg" alt="28mph &amp; Co."/>
+    <div class="cap">THE STOPLIGHT CARRIES THE STORY.<br/>GREEN LIGHT = GO AT 28.</div>
+  </div>
+  <div class="panel">
+    <div class="tag">REDUCED MARK</div>
+    <img class="mid" src="../assets/logo/mark-icon.svg" alt="Mark"/>
+    <div class="cap">FAVICON · APP ICON · SOCIAL AVATAR</div>
+  </div>
+  <div class="panel">
+    <div class="tag">SCALE TEST</div>
+    <div class="stack">
+      <img class="sm" src="../assets/logo/mark-icon.svg"/>
+      <img class="tiny" src="../assets/logo/mark-icon.svg"/>
+    </div>
+    <div class="cap">40PX &nbsp;·&nbsp; 20PX<br/>GREEN STILL READS AT SMALL SIZES</div>
+  </div>
+</div>
+</body></html>
