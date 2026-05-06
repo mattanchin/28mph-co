@@ -153,6 +153,60 @@ function initHeroCanvas() {
 }
 
 /* ============================================
+   SECTION-LABEL FLASH — pulse green on first viewport entry
+   ============================================ */
+function initLabelFlash() {
+  const labels = document.querySelectorAll('.section-label');
+  if (!labels.length) return;
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting && !e.target.dataset.flashed) {
+        e.target.dataset.flashed = '1';
+        e.target.classList.add('flashed');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '-20% 0px -20% 0px', threshold: 0 });
+
+  labels.forEach((l) => observer.observe(l));
+}
+
+/* ============================================
+   SCROLL HAIRLINE — right-edge progress indicator
+   ============================================ */
+function initScrollHairline() {
+  if (window.matchMedia('(max-width: 640px)').matches) return;
+
+  const rail = document.createElement('div');
+  rail.className = 'scroll-rail';
+  rail.setAttribute('aria-hidden', 'true');
+  const fill = document.createElement('div');
+  fill.className = 'scroll-rail__fill';
+  rail.appendChild(fill);
+  document.body.appendChild(rail);
+
+  let pending = false;
+  const update = () => {
+    pending = false;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
+    fill.style.transform = `scaleY(${progress.toFixed(4)})`;
+  };
+  const schedule = () => {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(update);
+  };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  update();
+}
+
+/* ============================================
    KINETIC HEADLINE — per-char weight ripple
    ============================================ */
 function initKineticHeadline() {
@@ -522,6 +576,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initScrollAnimations();
   initBeliefs();
+  initScrollHairline();
+  initLabelFlash();
   initKineticHeadline();
   initGreenWave();
   initFlowMethod();
