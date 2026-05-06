@@ -20,7 +20,7 @@ The visual system should feel like the brand personality described in the founda
 ## Logo
 
 ### Concept
-The wordmark is the logo. No icon needed at primary scale — the name is distinctive enough. The single visual accent is a circle in brand green (#00A85A) placed inside the bottom loop of the "8" in "28mph." This circle is the green light: the specific, ownable element that carries the entire origin story without explaining it.
+The wordmark is the logo. No icon needed at primary scale — the name is distinctive enough. The single visual accent is a circle in brand green (#18B185) placed inside the bottom loop of the "8" in "28mph." This circle is the green light: the specific, ownable element that carries the entire origin story without explaining it.
 
 At small scales (favicon, app icon, profile photo), the logo reduces to the "8" alone with the green dot — immediately recognizable once the full logo is known.
 
@@ -28,7 +28,7 @@ At small scales (favicon, app icon, profile photo), the logo reduces to the "8" 
 - **Text**: `28mph & Co.`
 - **Font**: Maison Neue Bold (first choice) or Inter Bold (second choice — use if Maison Neue is unavailable)
 - **Case**: Lowercase for `mph`, uppercase for `28` and `& Co.` (follows natural reading of the mixed numeral/text format)
-- **Green accent**: Filled circle inside bottom loop of the "8" — color #00A85A, sized to fit naturally within the counter (negative space of the letterform)
+- **Green accent**: Filled circle inside bottom loop of the "8" — color #18B185, sized to fit naturally within the counter (negative space of the letterform)
 - **Tracking**: -10 to -20 (slightly tighter than default — compressed and confident)
 - **Color**: Primary in pure black (#0F0F0F) with green accent. Also available in all-white (#FAFAFA) for dark backgrounds.
 
@@ -74,7 +74,7 @@ For contexts where the tagline is needed alongside the logo:
 |---|---|---|---|
 | **Black** | `#0F0F0F` | 15, 15, 15 | Primary text, dominant surfaces |
 | **White** | `#FAFAFA` | 250, 250, 250 | Primary background, reversed text |
-| **Green** | `#00A85A` | 0, 168, 90 | Accent only — the green light |
+| **Green** | `#18B185` | 24, 177, 133 | Accent only — the green light |
 | **Gray 90** | `#1A1A1A` | 26, 26, 26 | Dark surfaces, card backgrounds |
 | **Gray 70** | `#4A4A4A` | 74, 74, 74 | Secondary text, captions |
 | **Gray 40** | `#999999` | 153, 153, 153 | Tertiary text, disabled states, rules |
@@ -174,7 +174,7 @@ Generous vertical spacing is a brand signal — it communicates confidence and b
 /* Colors */
 --color-black: #0F0F0F;
 --color-white: #FAFAFA;
---color-green: #00A85A;
+--color-green: #18B185;
 --color-gray-90: #1A1A1A;
 --color-gray-70: #4A4A4A;
 --color-gray-40: #999999;

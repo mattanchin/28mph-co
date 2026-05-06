@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
   <title>28MPH &amp; Co. — Smarter moves. Strategic flow.</title>
   <meta name="description" content="A strategy-first advisory firm that helps leadership teams unlock clarity, eliminate friction, and build lasting momentum.">
   <link rel="icon" type="image/svg+xml" href="assets/logo/mark-icon.svg">
@@ -64,10 +65,10 @@
 
   <!-- HERO -->
   <section class="hero">
-    <canvas class="hero__canvas" id="hero-canvas"></canvas>
+    <span class="hero__numeral" aria-hidden="true">28</span>
     <div class="hero__content">
       <p class="hero__eyebrow">28MPH &amp; Co.</p>
-      <h1 class="hero__headline display">Smarter moves.<br>Strategic flow.</h1>
+      <h1 class="hero__headline display" data-kinetic>Smarter moves.<br>Strategic flow.</h1>
       <p class="hero__sub">A strategy-first advisory firm that helps leadership teams see the full picture, find the path others miss, and move through complexity without the chaos.</p>
       <div class="hero__cta">
         <a href="contact.html" class="btn btn--primary">Find your 28MPH →</a>
@@ -80,7 +81,7 @@
   <section class="section section--dark">
     <div class="container">
       <div class="philosophy fade-up">
-        <span class="section-label">The idea</span>
+        <span class="section-label">01 / 05 — The idea</span>
         <p class="pull-quote">In Manhattan, the speed limit is 25mph. Drive at 28, just three miles over, and two things happen at once: you stay ahead of traffic, and you hit every green light on any avenue. You're not racing. You're not at the limit. You're at the speed that works <em>with</em> the system.</p>
         <p>Most organizations never find it. They floor it between every red light, burning energy, fraying teams, ending up somewhere they didn't intend. Or they stay at the limit and wonder why everyone else seems to be moving.</p>
         <p>28 is the third option. Intentionally just ahead, and in sync with the grid at the same time.</p>
@@ -94,42 +95,72 @@
   <!-- WHAT WE DO -->
   <section class="section section--dark">
     <div class="container">
-      <span class="section-label fade-up">What we do</span>
+      <span class="section-label fade-up">02 / 05 — What we do</span>
       <h2 class="h1 fade-up delay-1">Strategy that connects everything.</h2>
       <p class="intro-text fade-up delay-2">We work across the disciplines that most firms keep in separate lanes: strategy, brand, communications, and organizational alignment. Companies don't need one in isolation. They need a team that can hold all four at once and connect them. They are one system.</p>
 
       <div class="cards-grid">
         <div class="card fade-up delay-1">
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="12" x2="15" y2="14"/>
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+              <!-- Strategy & Positioning: stoplight before motion — top light only -->
+              <rect x="11" y="1" width="6" height="2" rx="1" fill="currentColor" stroke="none"/>
+              <rect x="9" y="3" width="10" height="19" rx="2"/>
+              <circle cx="14" cy="9"  r="2.2"/>
+              <circle cx="14" cy="14.5" r="2.2" opacity="0.25"/>
+              <circle cx="14" cy="20" r="2.2" opacity="0.12"/>
+              <line x1="14" y1="22" x2="14" y2="27"/>
             </svg>
           </div>
           <h3 class="card__title">Strategy &amp; Positioning</h3>
           <p class="card__body">Clarify where you are, where you're going, and why it matters to the people you most need to reach.</p>
         </div>
         <div class="card fade-up delay-2">
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+              <!-- Narrative & Brand: two facing housings — internal vs external -->
+              <rect x="2" y="6" width="9" height="16" rx="1.8"/>
+              <circle cx="6.5" cy="10.5" r="1.6" opacity="0.25"/>
+              <circle cx="6.5" cy="14"   r="1.6" opacity="0.5"/>
+              <circle cx="6.5" cy="17.5" r="1.6" fill="currentColor" stroke="none"/>
+              <g transform="rotate(180 21.5 14)">
+                <rect x="17" y="6" width="9" height="16" rx="1.8"/>
+                <circle cx="21.5" cy="10.5" r="1.6" opacity="0.25"/>
+                <circle cx="21.5" cy="14"   r="1.6" opacity="0.5"/>
+                <circle cx="21.5" cy="17.5" r="1.6" fill="currentColor" stroke="none"/>
+              </g>
             </svg>
           </div>
           <h3 class="card__title">Narrative &amp; Brand</h3>
           <p class="card__body">Build the story that aligns your internal reality with your external expression — and actually moves people.</p>
         </div>
         <div class="card fade-up delay-3">
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+              <!-- Communications & Visibility: signal radiating from the lit light -->
+              <rect x="11" y="0" width="6" height="2" rx="1" fill="currentColor" stroke="none"/>
+              <rect x="9" y="2" width="10" height="14" rx="2"/>
+              <circle cx="14" cy="9" r="1.8" fill="currentColor" stroke="none"/>
+              <path d="M8 16 Q14 22 20 16" stroke-dasharray="0.5 2.5"/>
+              <path d="M5 18 Q14 28 23 18" stroke-dasharray="0.5 2.5" opacity="0.55"/>
             </svg>
           </div>
           <h3 class="card__title">Communications &amp; Visibility</h3>
           <p class="card__body">Shape how you're seen. Elevate leaders. Navigate high-stakes moments with precision and calm.</p>
         </div>
         <div class="card fade-up delay-4">
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+              <!-- Systems & Activation: housing in motion, speed lines trailing -->
+              <g transform="rotate(14 17 14)">
+                <rect x="14" y="6" width="8" height="14" rx="1.8"/>
+                <circle cx="18" cy="9.5"  r="1.4" opacity="0.2"/>
+                <circle cx="18" cy="13"   r="1.4" opacity="0.4"/>
+                <circle cx="18" cy="16.5" r="1.4" fill="currentColor" stroke="none"/>
+              </g>
+              <line x1="2"  y1="11" x2="11" y2="9"/>
+              <line x1="2"  y1="15" x2="10" y2="14" opacity="0.65"/>
+              <line x1="3"  y1="19" x2="9"  y2="18" opacity="0.4"/>
             </svg>
           </div>
           <h3 class="card__title">Systems &amp; Activation</h3>
@@ -150,7 +181,7 @@
     <div class="container">
       <div class="method-teaser">
         <div>
-          <span class="section-label fade-up">How we work</span>
+          <span class="section-label fade-up">03 / 05 — How we work</span>
           <h2 class="h1 fade-up delay-1">Five steps.<br>One principle.</h2>
           <p class="intro-text fade-up delay-2">You don't need to go faster. You need to see more. The 28MPH Flow Method is our structured approach to finding the clearest path forward, from destination to flow, without the detours.</p>
           <div style="margin-top:40px" class="fade-up delay-3">
@@ -188,7 +219,7 @@
   <!-- WHO WE WORK WITH -->
   <section class="section section--dark">
     <div class="container">
-      <span class="section-label fade-up">Who we work with</span>
+      <span class="section-label fade-up">04 / 05 — Who we work with</span>
       <h2 class="h1 fade-up delay-1">Founders. Operators.<br>Executive teams.</h2>
       <p class="intro-text fade-up delay-2">Leaders navigating real institutional complexity. Not looking to avoid it, but to move through it more precisely. The kind of problems where there's no established playbook, the stakes are high, and momentum alone isn't enough.</p>
 
@@ -215,7 +246,7 @@
   <section class="section section--mid">
     <div class="container">
       <div class="ai-edge fade-up">
-        <span class="section-label">The 28MPH edge</span>
+        <span class="section-label">05 / 05 — The 28MPH edge</span>
         <h2 class="h2">We've built AI into the work.<br>In a way that actually matters.</h2>
         <p>Not as a feature. As infrastructure. AI powers our landscape analysis, diagnostics, scenario modeling, and narrative iteration, compressing what used to take weeks into days.</p>
         <div style="margin-top:32px">

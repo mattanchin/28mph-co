@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The 28MPH Flow Method™ — 28MPH &amp; Co.</title>
+  <meta name="color-scheme" content="dark">
+  <title>The 28MPH Flow Method — 28MPH &amp; Co.</title>
   <meta name="description" content="Our five-step process for moving through complexity with clarity. From destination to flow.">
   <link rel="icon" type="image/svg+xml" href="assets/logo/mark-icon.svg">
   <link rel="canonical" href="https://www.28mph.com/method.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="28MPH &amp; Co.">
-  <meta property="og:title" content="The 28MPH Flow Method™ — 28MPH &amp; Co.">
+  <meta property="og:title" content="The 28MPH Flow Method — 28MPH &amp; Co.">
   <meta property="og:description" content="Our five-step process for moving through complexity with clarity. From destination to flow.">
   <meta property="og:url" content="https://www.28mph.com/method.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="The 28MPH Flow Method™ — 28MPH &amp; Co.">
+  <meta name="twitter:title" content="The 28MPH Flow Method — 28MPH &amp; Co.">
   <meta name="twitter:description" content="Our five-step process for moving through complexity with clarity. From destination to flow.">
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="css/styles.css">
@@ -64,7 +65,7 @@
   <section class="subhero section--dark">
     <div class="container subhero__content">
       <span class="section-label">Our approach</span>
-      <h1 class="display" style="margin-top:16px;max-width:760px">The 28MPH<br>Flow Method™</h1>
+      <h1 class="display" style="margin-top:16px;max-width:760px">The 28MPH<br>Flow Method</h1>
       <p class="intro-text" style="margin-top:24px">A five-step process for moving through complexity with clarity. Not a framework we impose. A process we move through together.</p>
     </div>
   </section>
@@ -75,7 +76,7 @@
   <section class="section section--dark">
     <div class="container">
       <div class="philosophy fade-up">
-        <span class="section-label">The principle</span>
+        <span class="section-label">01 / 02 — The principle</span>
         <p class="pull-quote">You don't need to go faster. You need to see more.</p>
         <p>Every step of the Method is designed around a single insight: most organizations are too zoomed in on the immediate problem to see what's actually going on. They're watching the next light. We look at the whole grid.</p>
         <p>That shift, from immediate to systemic, from reactive to intentional, is where the value lives. The Method gives that shift a structure.</p>
@@ -88,43 +89,83 @@
   <!-- FLOW METHOD STEPS -->
   <section class="section section--dark" id="method-steps">
     <div class="container">
-      <div class="method-layout">
 
-        <!-- Sticky flow map -->
-        <div class="method-layout__map">
-          <div class="flow-map">
-            <p class="label" style="margin-bottom:24px">The Flow Method™</p>
-            <div class="flow-map__track">
-              <div class="flow-node active" data-node="0">
-                <div class="flow-node__dot"></div>
-                <p class="flow-node__label">Set the Destination</p>
-              </div>
-              <div class="flow-map__line"></div>
-              <div class="flow-node" data-node="1">
-                <div class="flow-node__dot"></div>
-                <p class="flow-node__label">See the Grid</p>
-              </div>
-              <div class="flow-map__line"></div>
-              <div class="flow-node" data-node="2">
-                <div class="flow-node__dot"></div>
-                <p class="flow-node__label">Find the Friction</p>
-              </div>
-              <div class="flow-map__line"></div>
-              <div class="flow-node" data-node="3">
-                <div class="flow-node__dot"></div>
-                <p class="flow-node__label">Design the Route</p>
-              </div>
-              <div class="flow-map__line"></div>
-              <div class="flow-node" data-node="4">
-                <div class="flow-node__dot"></div>
-                <p class="flow-node__label">Get in Flow</p>
-              </div>
-            </div>
+      <!-- Sticky horizontal flow map -->
+      <div class="flow-map flow-map--horizontal" id="flow-map">
+        <div class="flow-map__head">
+          <p class="flow-map__title">The Flow Method</p>
+          <p class="flow-map__progress" data-progress>00 / 05</p>
+        </div>
+        <div class="flow-map__track">
+          <div class="flow-map__line" aria-hidden="true"></div>
+          <div class="flow-map__cursor" aria-hidden="true"></div>
+          <div class="flow-map__row">
+            <a href="#step-1" class="flow-node" data-node="0" data-pos="0">
+              <svg class="signal__svg" viewBox="0 0 30 56" aria-hidden="true">
+                <rect x="13" y="50" width="4" height="6" fill="currentColor"/>
+                <rect x="2" y="4" width="26" height="46" rx="4" fill="rgba(15,15,15,0.6)" stroke="currentColor" stroke-width="1"/>
+                <rect x="7" y="0" width="16" height="4" rx="2" fill="currentColor"/>
+                <circle cx="15" cy="15" r="5" class="flow-light flow-light--red"/>
+                <circle cx="15" cy="27" r="5" class="flow-light flow-light--yellow"/>
+                <circle cx="15" cy="39" r="5" class="flow-light flow-light--green"/>
+              </svg>
+              <span class="flow-node__num">01</span>
+              <span class="flow-node__label">Set the Destination</span>
+            </a>
+            <a href="#step-2" class="flow-node" data-node="1" data-pos="0.25">
+              <svg class="signal__svg" viewBox="0 0 30 56" aria-hidden="true">
+                <rect x="13" y="50" width="4" height="6" fill="currentColor"/>
+                <rect x="2" y="4" width="26" height="46" rx="4" fill="rgba(15,15,15,0.6)" stroke="currentColor" stroke-width="1"/>
+                <rect x="7" y="0" width="16" height="4" rx="2" fill="currentColor"/>
+                <circle cx="15" cy="15" r="5" class="flow-light flow-light--red"/>
+                <circle cx="15" cy="27" r="5" class="flow-light flow-light--yellow"/>
+                <circle cx="15" cy="39" r="5" class="flow-light flow-light--green"/>
+              </svg>
+              <span class="flow-node__num">02</span>
+              <span class="flow-node__label">See the Grid</span>
+            </a>
+            <a href="#step-3" class="flow-node" data-node="2" data-pos="0.5">
+              <svg class="signal__svg" viewBox="0 0 30 56" aria-hidden="true">
+                <rect x="13" y="50" width="4" height="6" fill="currentColor"/>
+                <rect x="2" y="4" width="26" height="46" rx="4" fill="rgba(15,15,15,0.6)" stroke="currentColor" stroke-width="1"/>
+                <rect x="7" y="0" width="16" height="4" rx="2" fill="currentColor"/>
+                <circle cx="15" cy="15" r="5" class="flow-light flow-light--red"/>
+                <circle cx="15" cy="27" r="5" class="flow-light flow-light--yellow"/>
+                <circle cx="15" cy="39" r="5" class="flow-light flow-light--green"/>
+              </svg>
+              <span class="flow-node__num">03</span>
+              <span class="flow-node__label">Find the Friction</span>
+            </a>
+            <a href="#step-4" class="flow-node" data-node="3" data-pos="0.75">
+              <svg class="signal__svg" viewBox="0 0 30 56" aria-hidden="true">
+                <rect x="13" y="50" width="4" height="6" fill="currentColor"/>
+                <rect x="2" y="4" width="26" height="46" rx="4" fill="rgba(15,15,15,0.6)" stroke="currentColor" stroke-width="1"/>
+                <rect x="7" y="0" width="16" height="4" rx="2" fill="currentColor"/>
+                <circle cx="15" cy="15" r="5" class="flow-light flow-light--red"/>
+                <circle cx="15" cy="27" r="5" class="flow-light flow-light--yellow"/>
+                <circle cx="15" cy="39" r="5" class="flow-light flow-light--green"/>
+              </svg>
+              <span class="flow-node__num">04</span>
+              <span class="flow-node__label">Design the Route</span>
+            </a>
+            <a href="#step-5" class="flow-node" data-node="4" data-pos="1">
+              <svg class="signal__svg" viewBox="0 0 30 56" aria-hidden="true">
+                <rect x="13" y="50" width="4" height="6" fill="currentColor"/>
+                <rect x="2" y="4" width="26" height="46" rx="4" fill="rgba(15,15,15,0.6)" stroke="currentColor" stroke-width="1"/>
+                <rect x="7" y="0" width="16" height="4" rx="2" fill="currentColor"/>
+                <circle cx="15" cy="15" r="5" class="flow-light flow-light--red"/>
+                <circle cx="15" cy="27" r="5" class="flow-light flow-light--yellow"/>
+                <circle cx="15" cy="39" r="5" class="flow-light flow-light--green"/>
+              </svg>
+              <span class="flow-node__num">05</span>
+              <span class="flow-node__label">Get in Flow</span>
+            </a>
           </div>
         </div>
+      </div>
 
-        <!-- Steps content -->
-        <div class="method-layout__steps">
+      <!-- Step sections, full-width below the sticky map -->
+      <div class="step-stack">
 
           <div class="step-section" id="step-1" data-step="0">
             <p class="step-section__num">01</p>
@@ -181,7 +222,6 @@
             </div>
           </div>
 
-        </div>
       </div>
     </div>
   </section>
@@ -191,7 +231,7 @@
   <!-- AI ACCELERATOR -->
   <section class="section section--mid" id="ai-accelerator">
     <div class="container">
-      <span class="section-label fade-up">The AI layer</span>
+      <span class="section-label fade-up">02 / 02 — The AI layer</span>
       <h2 class="h1 fade-up delay-1" style="margin-top:16px;max-width:680px">We've built AI into every step.</h2>
       <p class="intro-text fade-up delay-2">The 28MPH AI Accelerator isn't a separate service. It's integrated into the Method at every stage. It's how we compress time, amplify insight, and do in days what traditionally took months.</p>
 
