@@ -229,9 +229,10 @@ input, textarea, select { font: inherit; }
   justify-content: center;
   gap: 40px;
   opacity: 0;
+  pointer-events: none;
   transition: opacity var(--base-t);
 }
-.nav__overlay.open { opacity: 1; }
+.nav__overlay.open { opacity: 1; pointer-events: auto; }
 .nav__overlay-link {
   font-size: var(--h2);
   font-weight: var(--bold);

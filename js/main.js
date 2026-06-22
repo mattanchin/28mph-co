@@ -552,23 +552,6 @@ function initSpeedometer() {
 }
 
 /* ============================================
-   CONTACT FORM (basic)
-   ============================================ */
-function initContactForm() {
-  const form = document.querySelector('.form');
-  if (!form) return;
-  const success = document.querySelector('.form__success');
-
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    if (success) {
-      form.style.display = 'none';
-      success.style.display = 'block';
-    }
-  });
-}
-
-/* ============================================
    INIT
    ============================================ */
 document.addEventListener('DOMContentLoaded', () => {
@@ -581,6 +564,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initKineticHeadline();
   initGreenWave();
   initFlowMethod();
-  initContactForm();
   initSpeedometer();
 });
